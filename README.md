@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Hussain Maroof <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="waving hand">
+# Hi, I'm  Maroof Hussain <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="waving hand">
 
 ### Builder • Developer • Lifelong Learner
 
